@@ -263,7 +263,7 @@ tests/             pytest suite (includes a fake-LLM test)
 ```
 
 ## Submission
-
+Had a very good oppurtunity in building this RAG system
 ```bash
 git tag PRISM_GENAI_HACKATHON_Y2026
 git push origin PRISM_GENAI_HACKATHON_Y2026
