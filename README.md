@@ -4,6 +4,7 @@
 
 An event-driven RAG engine for full-duplex conversation. It listens to a transcript **chunk by chunk**, starts retrieving **before the user finishes speaking**, splits one spoken request into the **several queries it implies**, **refines the previous answer** when a late detail arrives (instead of restarting), **skips retrieval** for reformat or small-talk turns, and cites a corpus chunk for **every fact**. If the corpus lacks the answer, it says so explicitly.
 
+
 ---
 ## Submission Deliverables
 
@@ -263,7 +264,7 @@ tests/             pytest suite (includes a fake-LLM test)
 ```
 
 ## Submission
-Had a very good oppurtunity in building this RAG system
+
 ```bash
 git tag PRISM_GENAI_HACKATHON_Y2026
 git push origin PRISM_GENAI_HACKATHON_Y2026
