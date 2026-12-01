@@ -23,6 +23,7 @@ docker compose up --build
 
 This builds the image (CPU-only), **runs the full automated replay benchmark** (report written to `eval/results/report.md`), then serves the API on `http://localhost:8000`. No manual steps and no API key are needed.
 
+
 ### Option B: Local Python (3.11+)
 
 ```bash
@@ -38,6 +39,7 @@ pytest                                                   # tests
 ```
 
 ### LLM (optional)
+
 
 The system runs **fully offline** by default, using rule-based decomposition and extractive, sentence-level cited answers. To get fluent synthesized answers, put any OpenAI-compatible key in `.env`: Groq's free tier is the default, and Gemini or a local Ollama model also work (examples are in `.env.example`). The LLM is used for at most **one call per turn** (answer synthesis), plus optionally one for decomposition (`DECOMPOSER_MODE=llm`).
 
