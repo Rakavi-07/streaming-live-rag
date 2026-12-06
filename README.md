@@ -13,6 +13,7 @@ An event-driven RAG engine for full-duplex conversation. It listens to a transcr
 - **Git Release Tag:** `PRISM_GENAI_HACKATHON_Y2026`
 
 
+
 ## Quick start
 
 ### Option A: Docker (one command)
