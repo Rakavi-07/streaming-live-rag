@@ -4,7 +4,6 @@
 
 An event-driven RAG engine for full-duplex conversation. It listens to a transcript **chunk by chunk**, starts retrieving **before the user finishes speaking**, splits one spoken request into the **several queries it implies**, **refines the previous answer** when a late detail arrives (instead of restarting), **skips retrieval** for reformat or small-talk turns, and cites a corpus chunk for **every fact**. If the corpus lacks the answer, it says so explicitly.
 
-
 ---
 ## Submission Deliverables
 
@@ -20,7 +19,6 @@ An event-driven RAG engine for full-duplex conversation. It listens to a transcr
 ```bash
 docker compose up --build
 ```
-
 This builds the image (CPU-only), **runs the full automated replay benchmark** (report written to `eval/results/report.md`), then serves the API on `http://localhost:8000`. No manual steps and no API key are needed.
 
 
