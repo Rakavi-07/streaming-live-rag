@@ -12,8 +12,6 @@ An event-driven RAG engine for full-duplex conversation. It listens to a transcr
 - **AI Usage Disclosure Form:** [`docs/LangAI3.0_AI_Disclosure.docx`](./docs/LangAI3.0_AI_Disclosure.docx)
 - **Git Release Tag:** `PRISM_GENAI_HACKATHON_Y2026`
 
-
-
 ## Quick start
 
 ### Option A: Docker (one command)
