@@ -4,7 +4,6 @@
 
 An event-driven RAG engine for full-duplex conversation. It listens to a transcript **chunk by chunk**, starts retrieving **before the user finishes speaking**, splits one spoken request into the **several queries it implies**, **refines the previous answer** when a late detail arrives (instead of restarting), **skips retrieval** for reformat or small-talk turns, and cites a corpus chunk for **every fact**. If the corpus lacks the answer, it says so explicitly.
 
-
 ---
 ## Submission Deliverables
 
